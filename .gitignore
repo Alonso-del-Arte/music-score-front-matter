@@ -1,0 +1,11 @@
+# Vim
+*.swp
+
+# Miscellaneous
+draft/
+secrets/
+localdevicenotes.txt
+scratchpad.txt
+tempnotes.html
+tempnotes.md
+tempnotes.txt

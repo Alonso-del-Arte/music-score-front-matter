@@ -1,0 +1,10 @@
+@import "webDark.css" (prefers-color-scheme: dark);
+@import "webLight.css" (prefers-color-scheme: light);
+
+a:hover { text-decoration: none; font-size: 125%; font-weight: bold }
+
+div#foreword { column-count: 3 }
+
+@media only screen and (max-width: 420px) {
+	div#foreword { column-count: auto }
+}
