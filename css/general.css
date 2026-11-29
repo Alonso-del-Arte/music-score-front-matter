@@ -1,7 +1,7 @@
-div#cover h1 { text-align: center }
-div#cover h2 { text-align: center }
-div#cover h3 { text-align: center }
-div#cover h4 { text-align: center }
+div#cover h1 { text-align: center; font-size: 72pt }
+div#cover h2 { text-align: center; font-size: 48pt }
+div#cover h3 { text-align: center; font-size: 36pt }
+div#cover h4 { text-align: center; font-size: 18pt }
 div#foreword { column-count: 2 }
 div#foreword p { text-align: justify }
 table.instrQty td { vertical-align: bottom }
