@@ -1,3 +1,5 @@
+p.footnote { font-size: 10pt }
+
 div#cover, div#foreword { break-after: page }
 
 div#foreword { column-count: 2 }
