@@ -3,5 +3,3 @@ a:link { color: orange }
 a:hover { color: cyan }
 a:visited { color: brown }
 a:active { color: blue }
-
-div#foreword { column-gap: 2em }

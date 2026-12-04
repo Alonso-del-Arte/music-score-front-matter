@@ -3,7 +3,7 @@
 
 a:hover { text-decoration: none; font-size: 125%; font-weight: bold }
 
-div#foreword { column-count: 3 }
+div#foreword { column-count: 3; column-gap: 2em }
 
 @media only screen and (max-width: 420px) {
 	div#foreword { column-count: auto }
