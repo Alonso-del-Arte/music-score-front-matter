@@ -1,1 +1,2 @@
 div#cover, div#foreword { break-after: page }
+div#foreword { column-count: 2 }
