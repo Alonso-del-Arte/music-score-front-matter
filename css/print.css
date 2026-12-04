@@ -1,2 +1,3 @@
 div#cover, div#foreword { break-after: page }
 div#foreword { column-count: 2 }
+div#instrumentation h1 { text-align: center }
