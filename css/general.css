@@ -6,5 +6,6 @@ div#foreword h1, div#instrumentation h1 { font-size: 36pt }
 div#foreword { column-count: 2 }
 div#foreword p { text-align: justify }
 table.instrQty td { vertical-align: bottom }
+table.instrQty td.qty { text-align: right }
 
 div.notForPrint { border: 5px dashed purple; padding: 2em }
