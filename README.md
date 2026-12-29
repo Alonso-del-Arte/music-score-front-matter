@@ -18,7 +18,8 @@ of instruments.
 
 See [the index](index.html) for a list of scores. The front matter for the 
 Symphony No. 0 in C major by John Lopez is meant to be a template for new front 
-matter.
+matter. Note that Lopez's Zeroeth Symphony is not an actual musical composition 
+by a real or fictional composer.
 
 Note that although print styling is the primary concern in this project, some 
 effort has been made in the styling for screen display.
